@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lilien Bu — computer science student at UBC working on data systems, agent tooling, and interfaces that make technical work easier to inspect.">
+    <title>Lilien Bu — Computer Science, UBC</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">LB</span>
+                <span>Lilien Bu</span>
+            </a>
+            <nav class="nav" aria-label="Main navigation">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="writing/">Writing</a>
+                <a href="about/">About</a>
+                <a href="contact/">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero">
+            <div class="wrap hero-grid">
+                <div>
+                    <p class="eyebrow">Computer Science · UBC · Vancouver</p>
+                    <h1 class="display">I build systems that make <em>complex work</em> legible.</h1>
+                    <p class="lede">
+                        I’m Lilien, a computer science student interested in the space between
+                        data systems and interfaces. Lately that has meant database-backed tools,
+                        agent architectures, and writing that makes technical decisions easier to inspect.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button" href="#selected-work">Selected work <span class="arrow">↘</span></a>
+                        <a class="text-link" href="about/">More about me</a>
+                    </div>
+                </div>
+
+                <aside class="hero-aside" aria-label="Current focus">
+                    <p class="aside-label">Currently</p>
+                    <ul class="status-list">
+                        <li><span>Building</span> A test and evaluation module for PromptXBench</li>
+                        <li><span>Exploring</span> Layered MCP agents for computer-use tasks</li>
+                        <li><span>Based in</span> Vancouver, British Columbia</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section" id="selected-work">
+            <div class="wrap">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow">01 / Selected work</p>
+                        <h2>Things I’ve made and studied.</h2>
+                    </div>
+                    <p>Three projects that show how I think about systems, data, and the people using them.</p>
+                </div>
+
+                <div class="item-list">
+                    <a class="item" href="writing/layering-a-computer-use-agent.html">
+                        <span class="item-number">01</span>
+                        <div>
+                            <h3>MCP Computer-Use</h3>
+                            <p>A layered agent architecture for terminal, browser, and desktop tasks, with capabilities separated behind a broker instead of one oversized prompt.</p>
+                            <div class="item-meta">
+                                <span class="tag">Python</span>
+                                <span class="tag">MCP</span>
+                                <span class="tag">LangGraph</span>
+                            </div>
+                        </div>
+                        <span class="item-arrow" aria-hidden="true">↗</span>
+                    </a>
+
+                    <a class="item" href="writing/a-database-for-prompt-evaluation.html">
+                        <span class="item-number">02</span>
+                        <div>
+                            <h3>PromptXBench</h3>
+                            <p>A relational database and web app for tracking prompt versions, reusable test cases, evaluation criteria, and scores across models.</p>
+                            <div class="item-meta">
+                                <span class="tag">Oracle</span>
+                                <span class="tag">Express</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                        </div>
+                        <span class="item-arrow" aria-hidden="true">↗</span>
+                    </a>
+
+                    <a class="item" href="writing/what-belongs-in-an-options-dataset.html">
+                        <span class="item-number">03</span>
+                        <div>
+                            <h3>Option Pricing</h3>
+                            <p>A research codebase for options analytics, and a hard look at which variables actually belong in a model before the model gets built.</p>
+                            <div class="item-meta">
+                                <span class="tag">Python</span>
+                                <span class="tag">Data design</span>
+                                <span class="tag">Research</span>
+                            </div>
+                        </div>
+                        <span class="item-arrow" aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow">02 / Writing</p>
+                        <h2>Notes from the work.</h2>
+                    </div>
+                    <a class="text-link" href="writing/">All writing</a>
+                </div>
+
+                <div class="item-list">
+                    <a class="item writing-item" href="writing/layering-a-computer-use-agent.html">
+                        <span class="writing-date">2026 · Systems</span>
+                        <div>
+                            <h3>Layering a computer-use agent</h3>
+                            <p>Why one model should not own every action, and what a broker buys you when the task spans a terminal, a browser, and a desktop app.</p>
+                        </div>
+                        <span class="item-arrow" aria-hidden="true">↗</span>
+                    </a>
+
+                    <a class="item writing-item" href="writing/a-database-for-prompt-evaluation.html">
+                        <span class="writing-date">2026 · Databases</span>
+                        <div>
+                            <h3>A database for prompt evaluation</h3>
+                            <p>What PromptXBench had to model so that two prompt versions could be compared without losing the test case, the criterion, or the score.</p>
+                        </div>
+                        <span class="item-arrow" aria-hidden="true">↗</span>
+                    </a>
+
+                    <a class="item writing-item" href="writing/what-belongs-in-an-options-dataset.html">
+                        <span class="writing-date">2026 · Data</span>
+                        <div>
+                            <h3>What belongs in an options dataset</h3>
+                            <p>An audit of variable choices, and why an identifier from one dataset does not make every variable from that dataset reusable.</p>
+                        </div>
+                        <span class="item-arrow" aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <span>© 2026 Lilien Bu</span>
+            <span>Vancouver, BC · <a href="contact/">Get in touch</a></span>
+        </div>
+    </footer>
+</body>
+</html>

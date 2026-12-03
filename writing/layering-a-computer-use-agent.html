@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A design note on layering a computer-use agent: supervisor, domain agents, capability agents, and a broker.">
+    <title>Layering a computer-use agent — Lilien Bu</title>
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="../index.html">
+                <span class="brand-mark">LB</span>
+                <span>Lilien Bu</span>
+            </a>
+            <nav class="nav" aria-label="Main navigation">
+                <a href="../index.html">Home</a>
+                <a href="index.html" aria-current="page">Writing</a>
+                <a href="../about/">About</a>
+                <a href="../contact/">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <header class="article-header">
+            <div class="wrap">
+                <p class="eyebrow">Systems · Design note</p>
+                <h1>Layering a computer-use agent</h1>
+                <div class="article-meta">
+                    <span>2026</span>
+                    <span>·</span>
+                    <span>5 min read</span>
+                </div>
+            </div>
+        </header>
+
+        <article class="wrap article-body">
+            <p>
+                A computer-use agent looks simple from the outside: give a model a task, let it
+                choose an action, observe the result, repeat. The trouble starts when “action”
+                can mean running a shell command, clicking a browser button, or reading a desktop
+                window. Those are different tools with different failure modes, and one prompt
+                that tries to own all of them becomes hard to test and harder to change.
+            </p>
+
+            <p>
+                My current design splits the system into four layers. The point is not to add
+                abstraction for its own sake; it is to make each layer answer a smaller question.
+            </p>
+
+            <h2>Four layers, four questions</h2>
+            <p>
+                At the top, a <strong>supervisor</strong> reads the task, decides what kind of work
+                comes next, and delegates. It does not click. It does not write a Playwright script.
+                Its job is planning and composition.
+            </p>
+            <p>
+                Below that, <strong>domain agents</strong> understand a kind of task. A report agent
+                knows how to gather and structure information; an application agent knows the shape
+                of a form-filling workflow. They still do not touch the operating system directly.
+            </p>
+            <p>
+                The actual actions live in <strong>capability agents</strong>: terminal, browser,
+                desktop, and visual. Each one wraps a narrow surface and returns an observation in
+                a predictable shape. A failed command and a failed click should not look the same
+                to the layer above.
+            </p>
+            <p>
+                Between the agents and the tools sits a <strong>broker</strong>. It exposes stable
+                operations such as <code>terminal</code>, <code>browser</code>, <code>desktop_app</code>,
+                and <code>screen</code>. The agents call the broker; the broker decides which MCP
+                server or local adapter handles the request.
+            </p>
+
+            <h2>What the broker buys</h2>
+            <p>
+                A broker is a seam. It means the supervisor can be tested with a scripted model and
+                a mock broker before any real browser is launched. It means a capability can be
+                replaced without rewriting the planning prompt. It also means the system has one
+                place to enforce confirmation rules for risky actions.
+            </p>
+            <p>
+                The cost is real: more moving parts, more messages, and more latency. A single
+                agent with a terminal tool is easier to demo. The layered version is easier to
+                debug when the demo stops working, which is the trade I care about.
+            </p>
+
+            <blockquote>
+                The useful question is not “how smart is the agent?” It is “when it fails, can I
+                tell which layer failed?”
+            </blockquote>
+
+            <h2>What I would change next</h2>
+            <p>
+                The next version needs a stronger evaluation ledger: every task, step, observation,
+                and outcome recorded in one place. Right now the architecture is clear enough to
+                extend, but the evidence is still mostly manual. A small set of repeatable tasks
+                with pass/fail criteria would make changes to the broker or a capability agent much
+                easier to judge.
+            </p>
+            <p>
+                The other change is narrower permissions. A desktop agent should not inherit the
+                terminal’s ability to run arbitrary commands. The broker is the right place to draw
+                that boundary, but the boundary has to be explicit in the policy, not just implied
+                by which tool the model happens to choose.
+            </p>
+
+            <a class="back-link" href="index.html">← Back to writing</a>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <span>© 2026 Lilien Bu</span>
+            <span><a href="../index.html">Home</a> · <a href="../contact/">Contact</a></span>
+        </div>
+    </footer>
+</body>
+</html>
