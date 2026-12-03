@@ -32,18 +32,18 @@ npx serve .
 
 ## Before publishing
 
-Replace the obvious placeholders:
+Public contact details currently in the page:
 
 ```text
-hello@example.com
+liliumundpassiflora@outlook.com
 github.com/LiliumundPassiflora
-linkedin.com/in/your-profile
+linkedin.com/in/tianaibu
 ```
 
-Search the files:
+Check the public contact links:
 
 ```powershell
-Select-String -Path *.html, *\*.html -Pattern "hello@example.com|your-username|your-profile"
+Select-String -Path *.html, *\*.html -Pattern "liliumundpassiflora|linkedin|github.com"
 ```
 
 Then review:
