@@ -1,0 +1,96 @@
+[
+  {
+    "slug": "personal-site",
+    "visible": true,
+    "duration": "2026.11 — 2026.12",
+    "title": {
+      "en": "Personal Website",
+      "zh": "个人网站"
+    },
+    "type": {
+      "en": "Personal project",
+      "zh": "个人项目"
+    },
+    "summary": {
+      "en": "A bilingual static portfolio with a black-and-white visual system, a writing archive, and a timeline-based project page.",
+      "zh": "一个双语静态作品集：黑白视觉系统、写作归档，以及时间线式的项目页面。"
+    }
+  },
+  {
+    "slug": "promptxbench",
+    "visible": true,
+    "title": {
+      "en": "PromptXBench: Prompt Evaluation Database",
+      "zh": "PromptXBench：Prompt 评估数据库"
+    },
+    "summary": {
+      "en": "A relational database and web app for tracking prompt versions, reusable test cases, evaluation criteria, and scores across models.",
+      "zh": "一个关系型数据库与网页应用，用来追踪 prompt 版本、可复用测试用例、评价标准，以及不同模型的评分。"
+    },
+    "type": {
+      "en": "Coursework",
+      "zh": "课程作业"
+    },
+    "duration": {
+      "en": "2026.09 — 2026.11",
+      "zh": "2026.09 — 2026.11"
+    }
+  },
+  {
+    "slug": "computer-use-agent",
+    "visible": true,
+    "title": {
+      "en": "Layered Computer-Use Agent",
+      "zh": "分层 Computer-Use Agent"
+    },
+    "summary": {
+      "en": "A layered Python agent for terminal, browser, and desktop tasks, with capabilities separated behind a broker.",
+      "zh": "一个面向终端、浏览器和桌面任务的分层 Python agent，把能力拆到 broker 后面。"
+    },
+    "type": {
+      "en": "Personal project",
+      "zh": "个人项目"
+    },
+    "duration": {
+      "en": "2026.09 — 2026.11",
+      "zh": "2026.09 — 2026.11"
+    }
+  },
+  {
+    "slug": "options-analytics",
+    "visible": true,
+    "title": {
+      "en": "Options Analytics Research",
+      "zh": "期权分析研究"
+    },
+    "summary": {
+      "en": "An options research codebase audit focused on variable meaning, data shape, and the boundary between contract data and stock transactions.",
+      "zh": "一次期权研究代码库审计，关注变量含义、数据形状，以及合约数据与股票交易数据之间的边界。"
+    },
+    "type": {
+      "en": "Internship",
+      "zh": "实习"
+    },
+    "duration": {
+      "en": "2026.05 — 2026.08",
+      "zh": "2026.05 — 2026.08"
+    }
+  },
+  {
+    "slug": "nhrk",
+    "visible": false,
+    "duration": "2026.1 — 2026.12",
+    "title": {
+      "en": "Natsukawa Haruaki",
+      "zh": "夏川晴秋"
+    },
+    "type": {
+      "en": "TRPG Character",
+      "zh": "跑团角色"
+    },
+    "summary": {
+      "en": "All about original character Natsukawa Haruaki",
+      "zh": "关于原创角色夏川晴秋的故事"
+    }
+  }
+]

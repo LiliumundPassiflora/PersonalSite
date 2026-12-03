@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "writing-archive",
+    "project": "personal-site",
+    "date": "2026.11",
+    "title": {
+      "en": "Designing the writing archive",
+      "zh": "设计写作归档"
+    },
+    "summary": {
+      "en": "Why the writing section became a chronological archive instead of a set of category landing pages.",
+      "zh": "为什么写作区最终变成按时间排列的归档，而不是一组分类首页。"
+    },
+    "body": {
+      "en": "<p>The first version treated each writing category as its own landing page. It looked organized, but it hid the actual writing behind another layer of navigation. The archive should make the writing itself the first thing you see.</p><p>The current version keeps one chronological list and moves categories into the left menu and a small switcher. Category descriptions explain the section without becoming a second title.</p>",
+      "zh": "<p>第一版把每个分类都做成了独立的首页。它看起来很整齐，却把真正的文字藏在了另一层导航后面。归档应该先让人看到文章本身。</p><p>现在只有一份按时间排列的列表，分类被移到左侧菜单和标题下方的小切换器。分类说明解释这个栏目，而不是变成第二个标题。</p>"
+    },
+    "chapter": 1
+  },
+  {
+    "slug": "light-surface",
+    "project": "personal-site",
+    "date": "2026.12",
+    "title": {
+      "en": "Moving the site to a light surface",
+      "zh": "把网站移到浅色表面"
+    },
+    "summary": {
+      "en": "A note on the switch from a dark interface to a white base with a line-art image and a noisy gradient.",
+      "zh": "从深色界面切换到白色底、线稿图片和带噪点的渐变。"
+    },
+    "body": {
+      "en": "<p>The drawings are black line work on a transparent ground. A dark interface forced them to read as white lines, which changed the work. A white base lets the line work stay black and gives the page a cleaner starting point.</p><p>The gradient and noise are there to keep the surface from feeling flat, not to compete with the image. The result is quieter than the first dark version and closer to a printed page.</p>",
+      "zh": "<p>这些画是透明底上的黑色线稿。深色界面会把它们读成白线，改变作品本身。白色底让线稿保持黑色，也给页面一个更干净的起点。</p><p>渐变和噪点只是为了让表面不那么平，而不是和图片抢注意力。结果比第一版安静，也更接近一张印刷页。</p>"
+    },
+    "chapter": 2
+  },
+  {
+    "slug": "evaluation-schema",
+    "project": "promptxbench",
+    "date": "2026.10",
+    "title": {
+      "en": "Designing the evaluation schema",
+      "zh": "设计评估 schema"
+    },
+    "summary": {
+      "en": "Separating a test case from its result, and a criterion from the score it produces.",
+      "zh": "把 test case 和它的 result 分开，把 criterion 和它产生的 score 分开。"
+    },
+    "body": {
+      "en": "<p>A test case is reusable; a result belongs to one session, model, and prompt version. Combining them would duplicate the test definition on every run.</p><p>The same separation applies to criteria and scores. A criterion defines how to judge; an evaluation record stores one judgement on one result. That makes the schema longer, but it keeps the comparison query honest.</p>",
+      "zh": "<p>test case 是可复用的；result 属于某一次 session、某一个模型和某一个 prompt 版本。把它们合在一起，每次运行都要重复定义测试。</p><p>criterion 和 score 也一样。criterion 定义怎么判断；evaluation record 记录某个 result 上的一次判断。schema 因此更长，但比较查询会更诚实。</p>"
+    },
+    "chapter": 1
+  },
+  {
+    "slug": "boundary-tests",
+    "project": "promptxbench",
+    "date": "2026.11",
+    "title": {
+      "en": "Boundary tests for scores and keys",
+      "zh": "分数与键的边界测试"
+    },
+    "summary": {
+      "en": "Testing the places where the application and the database disagree about what valid means.",
+      "zh": "测试应用层和数据库对“有效”的理解不一致的地方。"
+    },
+    "body": {
+      "en": "<p>The application had to reject empty scores, binary values outside 0 and 1, and scored values outside the criterion range. The database could enforce some of those rules, but not all of them.</p><p>The useful tests were the boring ones: nulls, missing foreign keys, duplicates, and deletes that should fail. They found the places where a clean-looking form was passing a value the database would never accept.</p>",
+      "zh": "<p>应用层必须拒绝空分数、0/1 之外的 binary 分数，以及超出范围的 scored 分数。数据库能约束一部分，但不能约束全部。</p><p>最有用的测试都很无聊：null、缺失外键、重复键，以及本该失败的删除。它们找到了那些看起来通过了表单、数据库却不会接受的值。</p>"
+    },
+    "chapter": 2
+  },
+  {
+    "slug": "broker",
+    "project": "computer-use-agent",
+    "date": "2026.10",
+    "title": {
+      "en": "Why the agent has a broker",
+      "zh": "为什么 agent 需要 broker"
+    },
+    "summary": {
+      "en": "A stable operations surface between planning agents and the tools they use.",
+      "zh": "在规划 agent 和工具之间放一个稳定的操作面。"
+    },
+    "body": {
+      "en": "<p>A single model with a terminal tool is easy to demo and hard to debug. The broker gives the system one place to decide which capability handles a request.</p><p>It also makes testing possible: the supervisor can run against a mock broker before a real browser is launched. The extra layer costs latency, but it makes failure easier to localize.</p>",
+      "zh": "<p>一个带 terminal 工具的模型很容易演示，也很难 debug。broker 给系统一个统一的地方，决定由哪个能力处理请求。</p><p>它也让测试成为可能：supervisor 可以先跑在 mock broker 上，再启动真实浏览器。多一层会增加延迟，但失败更容易定位。</p>"
+    },
+    "chapter": 1
+  },
+  {
+    "slug": "mock-broker",
+    "project": "computer-use-agent",
+    "date": "2026.11",
+    "title": {
+      "en": "Testing capabilities with a mock broker",
+      "zh": "用 mock broker 测试能力"
+    },
+    "summary": {
+      "en": "What a scripted model can prove before any desktop or browser is involved.",
+      "zh": "在打开桌面或浏览器之前，一个 scripted model 能证明什么。"
+    },
+    "body": {
+      "en": "<p>The mock broker returns deterministic observations and records every call. That is enough to test routing, retries, and the shape of a task without opening a browser.</p><p>The real environment still has the final vote. The mock tests shorten the loop between a change and a useful failure.</p>",
+      "zh": "<p>mock broker 返回确定性的 observation，并记录每次调用。仅凭这一点，就能测试路由、重试和任务的结构，而不需要打开浏览器。</p><p>真实环境仍然有最后一票。mock 测试只是缩短了修改和有用失败之间的距离。</p>"
+    },
+    "chapter": 2
+  },
+  {
+    "slug": "option-variables",
+    "project": "options-analytics",
+    "date": "2026.07",
+    "title": {
+      "en": "Auditing option variables",
+      "zh": "审计期权变量"
+    },
+    "summary": {
+      "en": "Why a shared identifier does not make every field from an options table reusable.",
+      "zh": "为什么共享 identifier 不代表期权表里的每个字段都可以复用。"
+    },
+    "body": {
+      "en": "<p>A wind code identifies the underlying; it does not make strike, delta, or knockout barriers properties of a stock transaction. The shared key is a join key, not a licence to reuse semantics.</p><p>The audit separated contract terms and Greeks from the stock-level fields. Once the boundary was explicit, the dataset became smaller and easier to explain.</p>",
+      "zh": "<p>wind code 标识 underlying，但不代表 strike、delta 或 knockout barriers 是股票交易的属性。共享键只是 join key，不是复用语义的许可证。</p><p>审计把合约条款和 Greeks 与股票级字段分开。边界明确之后，dataset 更小，也更容易解释。</p>"
+    },
+    "chapter": 1
+  },
+  {
+    "slug": "prediction-ledger",
+    "project": "options-analytics",
+    "date": "2026.08",
+    "title": {
+      "en": "Separating predictions from outcomes",
+      "zh": "把预测和结果分开"
+    },
+    "summary": {
+      "en": "A prediction ledger needs market data, model runs, predictions, and realized outcomes in different places.",
+      "zh": "prediction ledger 需要把 market data、model runs、predictions 和 realized outcomes 放在不同位置。"
+    },
+    "body": {
+      "en": "<p>A prediction is not an outcome. Keeping them in separate tables makes it possible to evaluate a model after the fact without editing the record that produced the prediction.</p><p>The same discipline applies beyond options: record what was known at decision time, then compare it with what happened.</p>",
+      "zh": "<p>prediction 不是 outcome。把它们放在不同的表里，才能在事后评估模型，而不修改产生预测的记录。</p><p>这个纪律不只适用于期权：记录决策时已知的东西，再和后来发生的事比较。</p>"
+    },
+    "chapter": 2
+  }
+]

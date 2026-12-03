@@ -3,94 +3,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Writing by Lilien Bu on computer-use agents, database design, and data modelling.">
-    <title>Writing — Lilien Bu</title>
-    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <meta name="description" content="All Writings">
+    <title>All Writings — Lilien Bu</title>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/styles.css">
+    <script src="/assets/site.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header">
-        <div class="wrap header-inner">
-            <a class="brand" href="../index.html">
-                <span class="brand-mark">LB</span>
-                <span>Lilien Bu</span>
+    
+    <aside class="site-sidebar">
+        <div class="sidebar-top">
+            <a class="sidebar-home" href="/">
+                <img class="avatar" src="/assets/avatar.png" alt="Lilien Bu avatar">
+                <span class="sidebar-name">Lilien Bu</span>
             </a>
-            <nav class="nav" aria-label="Main navigation">
-                <a href="../index.html">Home</a>
-                <a href="index.html" aria-current="page">Writing</a>
-                <a href="../about/">About</a>
-                <a href="../contact/">Contact</a>
-            </nav>
+            <p class="sidebar-role">Computer Science & Statistics · UBC</p>
         </div>
-    </header>
 
-    <main id="main">
-        <section class="hero">
-            <div class="wrap">
-                <p class="eyebrow">Writing · Notes from the work</p>
-                <h1 class="display">Short notes on systems, data, and <em>decisions.</em></h1>
-                <p class="lede">
-                    I write to make technical choices inspectable: what I built, what I left out,
-                    and what I would change next time. These are working notes, not polished papers.
-                </p>
+        <nav class="side-nav" aria-label="Primary navigation">
+            <a href="/about/">About me</a>
+            <div class="side-subnav" aria-label="Contact"><a href="/about/#contact">Contact me</a></div>
+            <a href="/projects/">Projects</a>
+            <a href="/writing/" aria-current="page">Writing</a>
+            <div class="side-subnav" aria-label="Writing categories"><a href="/writing/#logs" data-category-link="logs" data-category-title="Logs" data-category-eyebrow="Logs" data-category-overview="Project logs, working notes, and decisions made along the way.">Logs</a><a href="/writing/#essays" data-category-link="essays" data-category-title="Articles" data-category-eyebrow="Articles" data-category-overview="Reading notes, film notes, and small observations from ordinary days.">Articles</a><a href="/writing/#fiction" data-category-link="fiction" data-category-title="Original fiction" data-category-eyebrow="Fiction" data-category-overview="Short stories and fragments, still being collected.">Fiction</a><a href="/writing/#trpg" data-category-link="trpg" data-category-title="Tabletop" data-category-eyebrow="TRPG" data-category-overview="Call of Cthulhu investigator; former Keeper. Campaign, character, and scenario notes.">TRPG</a></div>
+        </nav>
+
+        <div class="side-bottom">
+            <div class="lang-switch">
+                <a href="/writing/" aria-current="true">EN</a>
+                <span>/</span>
+                <a href="/zh/writing/">中文</a>
             </div>
-        </section>
-
-        <section class="section">
+        </div>
+    </aside>
+    <main class="site-main" id="main">
+        <div class="writing-sticky">
             <div class="wrap">
-                <div class="item-list">
-                    <a class="item writing-item" href="layering-a-computer-use-agent.html">
-                        <span class="writing-date">2026 · Systems</span>
-                        <div>
-                            <h3>Layering a computer-use agent</h3>
-                            <p>One model should not own every action. A supervisor, domain agents, capability agents, and a broker make the system easier to test and change.</p>
-                            <div class="item-meta">
-                                <span class="tag">Agents</span>
-                                <span class="tag">MCP</span>
-                            </div>
-                        </div>
-                        <span class="item-arrow" aria-hidden="true">↗</span>
-                    </a>
-
-                    <a class="item writing-item" href="a-database-for-prompt-evaluation.html">
-                        <span class="writing-date">2026 · Databases</span>
-                        <div>
-                            <h3>A database for prompt evaluation</h3>
-                            <p>How PromptXBench separates prompts, versions, test cases, criteria, sessions, results, and scores without losing the comparison.</p>
-                            <div class="item-meta">
-                                <span class="tag">Oracle</span>
-                                <span class="tag">Schema</span>
-                            </div>
-                        </div>
-                        <span class="item-arrow" aria-hidden="true">↗</span>
-                    </a>
-
-                    <a class="item writing-item" href="what-belongs-in-an-options-dataset.html">
-                        <span class="writing-date">2026 · Data</span>
-                        <div>
-                            <h3>What belongs in an options dataset</h3>
-                            <p>An audit of variable choices, and why a shared identifier is not the same thing as a shared model.</p>
-                            <div class="item-meta">
-                                <span class="tag">Data design</span>
-                                <span class="tag">Research</span>
-                            </div>
-                        </div>
-                        <span class="item-arrow" aria-hidden="true">↗</span>
-                    </a>
+                <div class="writing-submenu" aria-label="Writing categories">
+                    <a href="#all" data-category-link="all" data-category-title="All Writings" data-category-eyebrow="Writing" data-category-overview="A running archive of logs, articles, fiction, and tabletop notes." aria-current="page">All Writings</a><a href="#logs" data-category-link="logs" data-category-title="Logs" data-category-eyebrow="Logs" data-category-overview="Project logs, working notes, and decisions made along the way.">Logs</a><a href="#essays" data-category-link="essays" data-category-title="Articles" data-category-eyebrow="Articles" data-category-overview="Reading notes, film notes, and small observations from ordinary days.">Articles</a><a href="#fiction" data-category-link="fiction" data-category-title="Original fiction" data-category-eyebrow="Fiction" data-category-overview="Short stories and fragments, still being collected.">Fiction</a><a href="#trpg" data-category-link="trpg" data-category-title="Tabletop" data-category-eyebrow="TRPG" data-category-overview="Call of Cthulhu investigator; former Keeper. Campaign, character, and scenario notes.">TRPG</a>
+                </div>
+                <h1 data-writing-title data-writing-default="All Writings">All Writings</h1>
+                <p class="category-overview" data-writing-overview>A running archive of logs, articles, fiction, and tabletop notes.</p>
+            </div>
+        </div>
+        <section class="page-body">
+            <div class="wrap">
+                
+            <section class="writing-series-index" aria-label="Writing series" hidden>
+                <h2>Writing series</h2>
+                <div class="writing-series-links"><a class="writing-series-link" href="/writing/series/nhrk.html" data-series-categories="fiction">Natsukawa Haruaki</a></div>
+            </section>
+                <div class="post-list" data-writing-list>
+                    
+            <a class="post-row" href="/writing/review-lebolanegra.html" data-post-category="essays" data-post-tag="Articles">
+                <span class="post-date"><span class="post-date-line">2026.11 · Articles</span></span>
+                <div>
+                    <h3>Le Bola Negra: A Film Review</h3>
+                    <p>Posted also on Douban：https://movie.douban.com/review/17919043/</p>
+                </div>
+            </a>
+            <a class="post-row" href="/writing/fiction-14f45cf939.html" data-post-category="fiction" data-post-tag="Fiction">
+                <span class="post-date"><span class="post-date-line">2026.10 · Fiction</span><span class="post-date-line">Natsukawa Haruaki</span></span>
+                <div>
+                    <h3>《喝高了登入高天的不是你，气竭的我才是要飞升了》</h3>
+                    <p>夜晚、酒精，和半虚构的经历。</p>
+                </div>
+            </a>
+            <a class="post-row" href="/writing/fiction-444a2fe8b7.html" data-post-category="fiction" data-post-tag="Fiction">
+                <span class="post-date"><span class="post-date-line">2026.05 · Fiction</span><span class="post-date-line">Natsukawa Haruaki</span></span>
+                <div>
+                    <h3>《跨世纪拨号传讯》</h3>
+                    <p>沉默、固执，和不知是否为爱的情绪。</p>
+                </div>
+            </a>
+            <a class="post-row" href="/writing/fiction-91f8ed06d3.html" data-post-category="fiction" data-post-tag="Fiction">
+                <span class="post-date"><span class="post-date-line">2026.03 · Fiction</span><span class="post-date-line">Natsukawa Haruaki</span></span>
+                <div>
+                    <h3>《母亲的孩子》</h3>
+                    <p>母亲，自己，和名为可能性的存在。</p>
+                </div>
+            </a>
                 </div>
             </div>
         </section>
     </main>
-
-    <footer class="site-footer">
-        <div class="wrap footer-inner">
+    
+    <footer class="main-footer">
+        <div class="wrap">
             <span>© 2026 Lilien Bu</span>
-            <span><a href="../index.html">Home</a> · <a href="../contact/">Contact</a></span>
+            <span>Notes on systems, data, and the things in between.</span>
         </div>
     </footer>
 </body>

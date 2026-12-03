@@ -3,3 +3,5 @@ Thumbs.db
 server.*.log
 _preview_*.png
 .vercel
+__pycache__/
+*.pyc

@@ -1,0 +1,54 @@
+{
+  "en": [
+    {
+      "id": "logs",
+      "label": "Logs",
+      "title": "Logs",
+      "overview": "Project logs, working notes, and decisions made along the way."
+    },
+    {
+      "id": "essays",
+      "label": "Articles",
+      "title": "Articles",
+      "overview": "Reading notes, film notes, and small observations from ordinary days."
+    },
+    {
+      "id": "fiction",
+      "label": "Fiction",
+      "title": "Original fiction",
+      "overview": "Short stories and fragments, still being collected."
+    },
+    {
+      "id": "trpg",
+      "label": "TRPG",
+      "title": "Tabletop",
+      "overview": "Call of Cthulhu investigator; former Keeper. Campaign, character, and scenario notes."
+    }
+  ],
+  "zh": [
+    {
+      "id": "logs",
+      "label": "日志",
+      "title": "日志",
+      "overview": "项目日志、工作笔记，以及过程中做出的决定。"
+    },
+    {
+      "id": "essays",
+      "label": "随笔",
+      "title": "随笔",
+      "overview": "收录了迄今为止的阅读、观影笔记，和生活感悟。"
+    },
+    {
+      "id": "fiction",
+      "label": "原创故事",
+      "title": "原创故事",
+      "overview": "原创短篇与片段，暂时还在整理。"
+    },
+    {
+      "id": "trpg",
+      "label": "TRPG",
+      "title": "跑团",
+      "overview": "COC 调查员，曾担任守秘人（KP）。记录跑团、角色与模组笔记。"
+    }
+  ]
+}
